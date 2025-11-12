@@ -1,0 +1,22 @@
+package exp4;
+
+	public class OverloadExample 
+{
+		
+	    void show(int a)
+	    {
+	        System.out.println("Number: " + a);
+	    }
+
+	    void show(String name)
+	    {
+	        System.out.println("Name: " + name);
+	    }
+
+	    public static void main(String[] args) 
+	    {
+	        OverloadExample obj = new OverloadExample();
+	        obj.show(10);         
+	        obj.show("Anushka");  
+	    }
+}

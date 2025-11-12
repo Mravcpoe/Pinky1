@@ -1,0 +1,26 @@
+package exp01;
+
+import java.util.Scanner;
+
+public class factorial 
+{
+	
+static int find_fact(int m) 
+{ 
+int f=1; 
+for(int i=2; i<=m; i++) 
+f=f*i; 
+return(f); 
+} 
+public static void main(String args[]) 
+{ 
+Scanner ob=new Scanner(System.in); 
+System.out.print("Enter the value:"); 
+int n=ob.nextInt(); 
+int fact=find_fact(n); 
+System.out.print("\nFactorial of "+n+" = "+fact); 
+} 
+
+}
+
+

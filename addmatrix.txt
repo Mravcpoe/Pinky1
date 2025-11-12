@@ -1,0 +1,36 @@
+package exp6;
+
+	import java.util.*;
+
+	public class SimpleMatrix {
+	    public static void main(String[] args) {
+	        Scanner in = new Scanner(System.in);
+
+	        System.out.print("Enter rows and columns: ");
+	        int r = in.nextInt(), c = in.nextInt();
+
+	        int[][] a = new int[r][c], b = new int[r][c], sum = new int[r][c];
+
+	        System.out.println("Enter first matrix:");
+	        for (int i = 0; i < r; i++)
+	            for (int j = 0; j < c; j++)
+	                a[i][j] = in.nextInt();
+
+	        System.out.println("Enter second matrix:");
+	        for (int i = 0; i < r; i++)
+	            for (int j = 0; j < c; j++)
+	                b[i][j] = in.nextInt();
+
+	        for (int i = 0; i < r; i++)
+	            for (int j = 0; j < c; j++)
+	                sum[i][j] = a[i][j] + b[i][j];
+
+	        System.out.println("Sum of matrices:");
+	        for (int[] row : sum) {
+	            for (int val : row)
+	                System.out.print(val + " ");
+	            System.out.println();
+	        }
+	    }
+	}
+

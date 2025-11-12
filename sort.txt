@@ -1,0 +1,83 @@
+package exp5;
+
+import java.util.Scanner; 
+public class sort  
+	{ 
+	 void sort_array(int a[],int n) 
+	 { 
+	  for(int i=0;i<n-1;i++) 
+	  for(int j=i+1;j<n;j++) 
+	  if(a[i]>a[j]) 
+	    { 
+	     int temp=a[i]; 
+	     a[i]=a[j]; 
+	     a[j]=temp; 
+	    } 
+	 } 
+	  
+	 void sort_names(String b[],int n) 
+	 { 
+	  for(int i=0;i<n-1;i++) 
+	  for(int j=i+1;j<n;j++) 
+	  if(b[i].compareTo(b[j])>0) 
+	    { 
+	     String temp=b[i]; 
+	     b[i]=b[j]; 
+	     b[j]=temp; 
+	    } 
+	 } 
+	  
+	 public static void main(String args[]) 
+	 { 
+	  sort obj=new sort(); 
+	  Scanner in=new Scanner(System.in); 
+	  int n,ch; 
+	  do 
+	  { 
+	   System.out.println("\nMENU:1.Sort Integers 2.Sort Strings 3.Exit"); 
+	   System.out.println("Enter your choice:"); 
+	   ch=in.nextInt(); 
+	    
+	  switch(ch) 
+	  {  
+	  case 1: 
+	  System.out.println("Enter no  of values:"); 
+	  n=in.nextInt(); 
+	  int a[]=new int[n]; 
+	  System.out.println("Enter " +n+ " values:"); 
+	  for(int i=0;i<n;i++) 
+	  a[i]=in.nextInt(); 
+	   
+	   
+	  obj.sort_array(a,n);   
+	  System.out.println("Sorted Values are:"); 
+	  for(int i=0;i<n;i++) 
+	   System.out.print(+a[i]+" "); 
+	  break; 
+	   
+	  case 2: 
+	   System.out.println("Enter no  of names:"); 
+	   n=in.nextInt(); 
+	   in.nextLine(); 
+	   String b[]=new String[n]; 
+	   System.out.println("Enter " +n+ " names:"); 
+	   for(int i=0;i<n;i++) 
+	   b[i]=in.nextLine(); 
+	       
+	   obj.sort_names(b,n);    
+	   System.out.println("Sorted names are:"); 
+	   for(int i=0;i<n;i++) 
+	   System.out.println(b[i]); 
+	   break; 
+	    
+	  case 3: 
+	   System.out.println("Thank you...."); 
+	   break; 
+	   default: 
+	   System.out.println("Wrong choice"); 
+	   } 
+	  }
+	  while(ch!=3); 
+	 } 
+	} 
+
